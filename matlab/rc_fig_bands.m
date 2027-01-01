@@ -1,5 +1,5 @@
 function rc_fig_bands()
-%RC_FIG_BANDS  Fig. 6, distribution of the concentration at three cells.
+%RC_FIG_BANDS  Fig. 3, distribution of the concentration at three cells.
 %   RC_FIG_BANDS compares the percentiles of the Monte Carlo solution of the test aquifer
 %   with those of one run read with the rain clock.
 
@@ -49,5 +49,5 @@ function rc_fig_bands()
 
     g.Units = 'centimeters';
     g.Position = [1.3 10.55 17.3 0.4];
-    rc_fig_save(f, 'Fig_06');
+    rc_fig_save(f, 'Fig_03');
 end

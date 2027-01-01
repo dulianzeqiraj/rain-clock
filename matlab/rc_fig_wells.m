@@ -1,5 +1,5 @@
 function rc_fig_wells()
-%RC_FIG_WELLS  Fig. 11, wells of Fushe-Kuqe.
+%RC_FIG_WELLS  Fig. 7, wells of Fushe-Kuqe.
 %   RC_FIG_WELLS draws the response of two wells to a change of the quality of the
 %   recharge and to a patch, Monte Carlo solution against one run, and the uncertainty of
 %   a travel time caused by the rain and by the parameters.
@@ -115,5 +115,5 @@ function rc_fig_wells()
         'VerticalAlignment', 'top', 'Rotation', z);
     text(a, 105, 0.15, sprintf('the %d wells', n), 'FontSize', 9.35);
     rc_panel(a, 'd', 'Uncertainty of a travel time: rain against parameters');
-    rc_fig_save(f, 'Fig_11');
+    rc_fig_save(f, 'Fig_07');
 end

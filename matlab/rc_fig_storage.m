@@ -1,5 +1,5 @@
 function rc_fig_storage()
-%RC_FIG_STORAGE  Fig. 5, storage in the test aquifer.
+%RC_FIG_STORAGE  Fig. 2, storage in the test aquifer.
 %   RC_FIG_STORAGE draws the variance of the accumulated flow against time, and the
 %   standard deviation of the heads against the memory of the aquifer.
 
@@ -76,5 +76,5 @@ function rc_fig_storage()
     rc_legend(a, [h hh], {'x = 500 m', 'x = 1000 m', 'x = 1500 m', '(\theta k_1/2)^{1/2}'}, ...
         'Location', 'southwest');
     rc_panel(a, 'b', 'Heads after 20 years');
-    rc_fig_save(f, 'Fig_05');
+    rc_fig_save(f, 'Fig_02');
 end

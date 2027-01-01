@@ -1,5 +1,5 @@
 function rc_fig_maps()
-%RC_FIG_MAPS  Fig. 10, time to the sea and rain dispersivity at Fushe-Kuqe.
+%RC_FIG_MAPS  Fig. 6, time to the sea and rain dispersivity at Fushe-Kuqe.
 %   RC_FIG_MAPS draws both maps with logarithmic colours that cover all values, and the
 %   patch of RC_FK_MC.
 
@@ -51,5 +51,5 @@ function rc_fig_maps()
         rc_panel(a, char(96 + k), nm{k});
     end
 
-    rc_fig_save(f, 'Fig_10');
+    rc_fig_save(f, 'Fig_06');
 end

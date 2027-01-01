@@ -1,5 +1,5 @@
 function rc_fig_rain()
-%RC_FIG_RAIN  Fig. 9, recharge at Fushe-Kuqe, 1981-2025.
+%RC_FIG_RAIN  Fig. 5, recharge at Fushe-Kuqe, 1981-2025.
 %   RC_FIG_RAIN draws the annual totals, the departure of the rain clock from the
 %   calendar, the function W, and the variance time against the length of the blocks.
 
@@ -109,5 +109,5 @@ function rc_fig_rain()
     ylabel(a, 'Variance time \theta_B (yr)');
     rc_legend(a, h, {'recharge', 'rainfall'}, 'Location', 'northwest');
     rc_panel(a, 'd', 'Variance time from the record');
-    rc_fig_save(f, 'Fig_09');
+    rc_fig_save(f, 'Fig_05');
 end

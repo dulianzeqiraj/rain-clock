@@ -1,5 +1,5 @@
 function rc_fig_model()
-%RC_FIG_MODEL  Fig. 8, the aquifer of Fushe-Kuqe and its model.
+%RC_FIG_MODEL  Fig. 4, the aquifer of Fushe-Kuqe and its model.
 %   RC_FIG_MODEL draws the site with the boundaries of the model, the transmissivity, and
 %   the heads with the flow lines of the reference model.
 
@@ -75,7 +75,7 @@ function rc_fig_model()
     rc_panel(a, 'c', 'Heads and flow lines');
 
     mapkey(f, c);
-    rc_fig_save(f, 'Fig_08');
+    rc_fig_save(f, 'Fig_04');
 end
 
 function mapbar(a, p, s, t, tl)
